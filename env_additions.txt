@@ -1,0 +1,8 @@
+# Add these lines to your .env
+OAUTH_STATE_SECRET=another-long-random-string
+INSTAGRAM_CLIENT_ID=
+INSTAGRAM_CLIENT_SECRET=
+INSTAGRAM_REDIRECT_URI=https://your-domain/connect
+LINKEDIN_CLIENT_ID=
+LINKEDIN_CLIENT_SECRET=
+LINKEDIN_REDIRECT_URI=http://localhost:8501/connect
