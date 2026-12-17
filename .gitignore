@@ -12,9 +12,10 @@ __pycache__/
 
 # Database
 *.db
-data/
 
 # VS Code
 .vscode/
+
+# Backup and archive files
 *.bak
 *.zip
